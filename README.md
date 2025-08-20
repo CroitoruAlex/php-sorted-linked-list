@@ -11,9 +11,9 @@
 - ✅ Optional uniqueness enforcement
 - ✅ Iterable, Countable, JSON serializable
 - ✅ No external dependencies
-- ✅ PHPStan
-- ✅ PHPCS
-- ✅ Unit Tests
+- ✅ PHPStan => `docker exec -it laravel_app ./vendor/bin/phpstan analyze (--level) app`
+- ✅ PHPCS => `docker exec -it laravel_app ./vendor/bin/phpcs`
+- ✅ Unit Tests => `docker exec -it laravel_app ./vendor/bin/phpunit --testdox`
 - ✅ PSR-12 compliant
 
 ---
