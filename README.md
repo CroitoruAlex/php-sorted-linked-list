@@ -31,16 +31,3 @@ docker compose up --build
 ```
 
 ---
-
-## 📦 Planned Improvements (v2)
-
-The current version of `SortedLinkedList` is a standalone class designed for internal use in PHP projects (e.g., Laravel).
-
-**Planned for version 2.0:**
-
-- 🎯 Extract into a standalone Composer package
-- 📦 Installable via: `composer require yourname/sorted-linked-list`
-- 📚 Document public API using PHPDoc and Swagger
-
-This will make the library reusable in any PHP project as a clean, dependency-free sorted data structure.
-
