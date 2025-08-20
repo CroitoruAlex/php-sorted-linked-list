@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<ruleset name="LaravelProject">
+    <description>Code style rules for Laravel 12 project</description>
+
+    <file>app</file>
+    <file>routes</file>
+    <file>tests</file>
+
+    <rule ref="PSR12"/>
+
+    <rule ref="Generic.Files.LineLength">
+        <properties>
+            <property name="lineLimit" value="120"/>
+            <property name="absoluteLineLimit" value="160"/>
+        </properties>
+    </rule>
+
+    <exclude-pattern>vendor/*</exclude-pattern>
+    <exclude-pattern>storage/*</exclude-pattern>
+</ruleset>
